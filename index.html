@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RF Calc JP — RF の電力・電圧・dB・VSWR の計算 / RF Calculator</title>
+<meta name="description" content="RF Calc JP は、RF（高周波・無線）の電力・電圧・dB・VSWR などを、絶対値と相対値（dB）を混ぜて計算できるツールです（iPhone / iPad）。">
+<style>
+  :root{
+    --bg:#ffffff; --fg:#1b1f24; --muted:#5b6570; --line:#e5e8ec;
+    --accent:#2563a8; --card:#f6f8f9;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);
+       font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Segoe UI",Roboto,sans-serif;
+       line-height:1.75;-webkit-text-size-adjust:100%}
+  .wrap{max-width:760px;margin:0 auto;padding:40px 22px 80px}
+  header{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:12px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .icon{width:44px;height:44px;border-radius:10px;flex:0 0 auto}
+  h1{font-size:1.35rem;margin:0}
+  .sub{color:var(--muted);font-size:.9rem;margin-top:2px}
+  h2{font-size:1.05rem;margin:2.2em 0 .4em;color:var(--accent)}
+  .lang{color:var(--muted);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;margin-top:2.6em}
+  p{margin:.5em 0}
+  ul{margin:.4em 0 .8em;padding-left:1.2em}
+  li{margin:.25em 0}
+  a{color:var(--accent)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:1em 0}
+  .links a{display:inline-block;margin:6px 10px 0 0;padding:8px 14px;border:1px solid var(--line);border-radius:999px;text-decoration:none}
+  .links a.store{background:var(--accent);border-color:var(--accent);color:#fff}
+  footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><img class="icon" src="images/icon.png" width="44" height="44" alt="">
+      <div><h1>RF Calc JP</h1><div class="sub">RF の電力・電圧・dB・VSWR の計算 / RF Calculator</div></div>
+    </div>
+  </header>
+
+  <div class="card">
+    <p>RF Calc JP は、RF（高周波・無線）の電力・電圧・dB・VSWR などを、絶対値と相対値（dB）を混ぜて計算できるツールです。iPhone・iPad 向け。</p>
+    <p>RF Calc JP is a tool for RF (radio-frequency) calculations of power, voltage, dB, and VSWR — mixing absolute values with relative values (dB). For iPhone and iPad.</p>
+  </div>
+
+  <div class="links">
+    <a class="store" href="https://apps.apple.com/app/id6815598081">App Store で見る</a>
+    <a href="support.html">サポート / Support</a>
+    <a href="privacy.html">プライバシーポリシー / Privacy Policy</a>
+  </div>
+
+  <div class="lang">日本語</div>
+  <h2>主な機能</h2>
+  <ul>
+    <li>Power：W / mW / µW / nW / dBm / dBW の相互変換。電力の絶対値に、利得・損失（dB）を続けて加減算できます（例：1 W − 3.8 dB → 26.2 dBm）。</li>
+    <li>RF Chain：無線機の出力から、ケーブル損失・アンプ利得などを段ごとに足し引きして、最終出力を求めます。</li>
+    <li>Voltage：V / mV / µV / nV と dBV / dBmV / dBµV の変換（インピーダンス 50 / 75 / 600 Ω・任意の値）。</li>
+    <li>単位変換：電力・電圧・抵抗（インピーダンス）の単位をまとめて相互変換。</li>
+    <li>dB：dB と電力比・電圧比の相互変換。</li>
+    <li>VSWR：VSWR・反射係数・リターンロス・反射電力・ミスマッチロスの相互変換。</li>
+    <li>効率：DC 電圧・DC 電流・RF 出力から、効率・必要な電流・期待できる RF 出力を計算。</li>
+  </ul>
+
+  <div class="lang">English</div>
+  <h2>Features</h2>
+  <ul>
+    <li>Power: convert between W / mW / µW / nW / dBm / dBW, and apply gains and losses (dB) to an absolute power value in sequence (e.g. 1 W − 3.8 dB → 26.2 dBm).</li>
+    <li>RF Chain: start from a transmitter’s output and add cable loss, amplifier gain and so on, stage by stage, to find the final output.</li>
+    <li>Voltage: convert V / mV / µV / nV and dBV / dBmV / dBµV (impedance 50 / 75 / 600 Ω or a custom value).</li>
+    <li>Unit: convert units of power, voltage and resistance (impedance).</li>
+    <li>dB: convert between dB and power ratio / voltage ratio.</li>
+    <li>VSWR: convert between VSWR, reflection coefficient, return loss, reflected power and mismatch loss.</li>
+    <li>Efficiency: from DC voltage, DC current and RF output, find efficiency, required current or expected RF output.</li>
+  </ul>
+
+  <footer>
+    © 2026 八玉子Works（JL1LCQ） · RF Calc JP
+  </footer>
+</div>
+</body>
+</html>
